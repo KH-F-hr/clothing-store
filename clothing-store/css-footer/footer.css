@@ -26,6 +26,7 @@ body {
     gap: 12px;
   }
   .banner-title {
+    font-family: 'Vazirmatn', sans-serif;
     font-size: 22px;
     font-weight: 700;
     color: #60474d;
@@ -133,5 +134,87 @@ body {
     align-items: center;
     font-size: 22px;
     font-weight: 700;
-    margin-top: 25px;
+    margin-top: 75px;
+  }
+.footer-bottom {
+    border-top: 1px solid #fcf3f4;
+    margin-top: 40px;
+    padding-top: 20px;
+    text-align: center;
+  }
+  
+  .copyright-text {
+    font-size: 22px;
+    font-weight: 400;
+  }
+
+@media (max-width: 1320px) {
+    .instagram-banner {
+      margin-left: 20px;
+      margin-right: 20px;
+    }
+  }
+  
+  @media (max-width: 992px) {
+    .footer-columns {
+      flex-wrap: wrap;
+      gap: 40px;
+    }
+  
+    .footer-col {
+      width: calc(50% - 20px);
+    }
+  
+    .trust-box {
+      margin-top: 10px;
+    }
+  }
+  
+  @media (max-width: 600px) {
+    .instagram-banner {
+      height: auto;
+      min-height: 140px;
+      padding: 20px 15px;
+      margin-bottom: 35px;
+      text-align: center;
+    }
+  
+    .banner-title {
+      font-size: 18px;
+    }
+  
+    .banner-btn {
+      width: 145px;
+      height: 48px;
+      font-size: 16px;
+    }
+  
+    .footer-columns {
+      flex-direction: column;
+      align-items: center;
+      text-align: center;
+    }
+  
+    .footer-col {
+      width: 100%;
+      align-items: center;
+    }
+  
+    .footer-title {
+      font-size: 20px;
+    }
+  
+    .footer-item,
+    .footer-text,
+    .footer-links a {
+      font-size: 18px;
+    }
+  
+    .trust-box {
+      margin-top: 10px;
+    }
+  
+    .copyright-text {
+      font-size: 16px;
+    }
   }
