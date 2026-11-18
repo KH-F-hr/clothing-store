@@ -1,0 +1,11 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+  }
+  body {
+    font-family: 'Vazirmatn', sans-serif;
+    background-color: #fcf3f4;
+    direction: rtl;
+    padding-top: 40px; /* فاصله اولیه از بالای صفحه برای نمایش بهتر بنر */
+  }
