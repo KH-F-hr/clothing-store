@@ -3,9 +3,44 @@
     padding: 0;
     box-sizing: border-box;
   }
-  body {
+body {
     font-family: 'Vazirmatn', sans-serif;
     background-color: #fcf3f4;
     direction: rtl;
-    padding-top: 40px; /* فاصله اولیه از بالای صفحه برای نمایش بهتر بنر */
+    padding-top: 40px; 
+  }
+.instagram-banner {
+    max-width: 1280px;
+    height: 150px;
+    margin: 0 auto 55px auto; 
+    background-color: #f9d4d5; 
+    background-image: url('fe922f35f0315b8d32e7fd348d6120fadf2e1e24.png');
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    border-radius: 12px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 12px;
+  }
+  .banner-title {
+    font-size: 22px;
+    font-weight: 700;
+    color: #60474d;
+  }
+  .banner-btn {
+    width: 165px;
+    height: 55px;
+    background-color: #60474d;
+    color: #fcf3f4;
+    font-size: 18px;
+    font-weight: 700;
+    border-radius: 10px;
+    text-decoration: none;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    transition: opacity 0.2s ease;
   }
