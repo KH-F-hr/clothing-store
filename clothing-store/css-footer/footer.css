@@ -44,3 +44,34 @@ body {
     align-items: center;
     transition: opacity 0.2s ease;
   }
+  .site-footer {
+    background-color: #60474d;
+    color: #fcf3f4;
+    min-height: 380px;
+    padding: 50px 20px 25px 20px;
+  }
+  
+  .footer-container {
+    max-width: 1280px;
+    width: 100%;
+    margin: 0 auto;
+  }
+  
+  .footer-columns {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    gap: 30px;
+  }
+  
+  .footer-col {
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+  }
+  
+  .footer-title {
+    font-size: 24px;
+    font-weight: 700;
+    margin-bottom: 4px;
+  }
