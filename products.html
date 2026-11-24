@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Norawear</title>
+    <link rel="stylesheet" href="products.css">
+
+</head>
+<body>
+    <main class="main">
+        <section class="banner">
+            <div class="banner-text">
+                <h1>با نورا بدرخش!</h1>
+                <p>استایلت رو با ما بساز</p>
+                <a href="#" class="btn">مشاهده محصولات</a>
+            </div>
+            <div class="banner-img" role="img" aria-label="رگال لباس"></div>
+        </section>
+        <h2 class="section-title">دسته بندی محصولات</h2>
+        <section class="categories">
+            <button class="arrow-r" aria-label="قبلی">&gt;</button>
+            <div class="category-list" id="category-list">
+                <a href="#" class="card"><div class="img"><span>شومیز</span></div></a>
+                <a href="#" class="card"><div class="img"><span>تیشرت</span></div></a>
+                <a href="#" class="card"><div class="img"><span>هودی</span></div></a>
+                <a href="#" class="card"><div class="img"><span>سوییشرت</span></div></a>
+            </div>
+            <button class="arrow-l" aria-label="بعدی">&lt;</button>
+        </section>
+        <h2 class="section-title">جدیدترین محصولات</h2>
+        <section class="products">
+            <article class="product">
+                 <div class="img"></div>
+                 <p class="name">محصول</p>
+                 <p class="price">قیمت</p>
+                 <button class="btn">افزودن به سبد خرید</button>
+            </article>
+            <article class="product">
+                 <div class="img"></div>
+                 <p class="name">محصول</p>
+                 <p class="price">قیمت</p>
+                 <button class="btn">افزودن به سبد خرید</button>
+            </article>
+            <article class="product">
+                 <div class="img"></div>
+                 <p class="name">محصول</p>
+                 <p class="price">قیمت</p>
+                 <button class="btn">افزودن به سبد خرید</button>
+            </article>
+            <article class="product">
+                 <div class="img"></div>
+                 <p class="name">محصول</p>
+                 <p class="price">قیمت</p>
+                 <button class="btn">افزودن به سبد خرید</button>
+            </article>
+        </section>
+        <div class="all">
+            <a href="#" class="btn">مشاهده همه محصولات</a>
+        </div>
+        <script>
+            const track = document.getElementById('category-list');
+            const step = () => track.clientWidth* .6;
+            document.querySelector('.arrow-r').onclick = () => track.scrollBy( {left :step (), behavior:"smooth"});
+            document.querySelector('.arrow-l').onclick = () => track.scrollBy( {left :-step(), behavior:"smooth" });
+        </script>
+    </main>
+</body>
+</html>
