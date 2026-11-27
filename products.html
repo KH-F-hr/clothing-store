@@ -19,14 +19,24 @@
         </section>
         <h2 class="section-title">دسته بندی محصولات</h2>
         <section class="categories">
-            <button class="arrow-r" aria-label="قبلی">&gt;</button>
+            
+            <button class="arrow arrow-r" id="rightBtn" aria-label="قبلی">&#10094;</button>
+
             <div class="category-list" id="category-list">
-                <a href="#" class="card"><div class="img"><span>شومیز</span></div></a>
-                <a href="#" class="card"><div class="img"><span>تیشرت</span></div></a>
-                <a href="#" class="card"><div class="img"><span>هودی</span></div></a>
-                <a href="#" class="card"><div class="img"><span>سوییشرت</span></div></a>
+                <a href="#" class="card shirt"><div class="img"><span>شومیز</span></div></a>
+                <a href="#" class="card tshirt"><div class="img"><span>تیشرت</span></div></a>
+                <a href="#" class="card hoodie"><div class="img"><span>هودی</span></div></a>
+                <a href="#" class="card sweatshirt"><div class="img"><span>سوییشرت</span></div></a>
+                <a href="#" class="card set"><div class="img"><span>ست</span>
+                </div></a>
+                <a href="#" class="card knitwear"><div class="img"><span>بافت</span></div></a>
+                <a href="#" class="card coat"><div class="img"><span>کت</span>
+                </div></a>
+
             </div>
-            <button class="arrow-l" aria-label="بعدی">&lt;</button>
+
+            <button class="arrow arrow-l" id="leftBtn" aria-label="بعدی">&#10095;</button>
+            
         </section>
         <h2 class="section-title">جدیدترین محصولات</h2>
         <section class="products">
@@ -59,10 +69,28 @@
             <a href="#" class="btn">مشاهده همه محصولات</a>
         </div>
         <script>
-            const track = document.getElementById('category-list');
-            const step = () => track.clientWidth* .6;
-            document.querySelector('.arrow-r').onclick = () => track.scrollBy( {left :step (), behavior:"smooth"});
-            document.querySelector('.arrow-l').onclick = () => track.scrollBy( {left :-step(), behavior:"smooth" });
+            const categoryList = document.getElementById('category-list');
+
+            const rightBtn = document.getElementById('rightBtn');
+            const leftBtn = document.getElementById('leftBtn');
+
+            const step = 216;
+
+            // دکمه سمت راست: برگشت به دسته بندی قبلی
+            rightBtn.addEventListener('click', () => {
+                categoryList.scrollBy({
+                    left: 216,
+                    behavior: 'smooth'
+                });
+            });
+
+            // دکمه سمت چپ: رفتن به دسته بندی بعدی
+            leftBtn.addEventListener('click', () => {
+                categoryList.scrollBy({
+                    left: -216,
+                    behavior: 'smooth'
+                });
+            });
         </script>
     </main>
 </body>
