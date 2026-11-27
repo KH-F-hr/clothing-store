@@ -4,7 +4,7 @@
 
 body {
     font-family: 'Vazirmatn', sans-serif;
-    color:#FCF3F4 ;
+    color:#F9D4D5 ;
 }
 a { color: inherit; text-decoration: none;}
 .banner { 
@@ -202,23 +202,55 @@ a { color: inherit; text-decoration: none;}
     
 }
 
-.arrow-r, .arrow-l {
+
+/* دکمه های جابه جایی دسته بندی */
+
+.categories {
+    position: relative;
+    display: flex;
+    align-items: center;
+    padding: 0 50px;
+}
+
+/* دکمه های عقب و جلو */
+
+.arrow {
     position: absolute;
     top: 50%;
     transform: translateY(-50%);
-    display: flex;
-    align-items: center;
-    justify-content: center;
+
     width: 36px;
     height: 36px;
     padding: 0;
+
     border: 2.5px solid #60474D;
-    border-radius: 18px;
+    border-radius: 50%;
+
     background: transparent;
     color: #60474D;
-    font-size: 18px;
-    line-height: 1;
+
+    font-size: 20px;
     cursor: pointer;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    appearance: none;
+    -webkit-appearance: none;
+
+    z-index: 10;
 }
-.arrow-r { right: -48px; }
-.arrow-l { left: -48px; }
+
+/* دکمه سمت راست */
+
+.arrow-r {
+    right: 5px;
+}
+
+/* دکمه سمت چپ */
+
+.arrow-l {
+    left: 5px;
+}
+
