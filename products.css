@@ -238,6 +238,11 @@ a { color: inherit; text-decoration: none;}
     border-color: #F9D4D5;
     color: #F9D4D5;
 }
+.arrow svg {
+    display: block;
+    width: 18px;
+    height: 18px;
+}
 /* دکمه های جابه جایی دسته بندی */
 
 .categories {
