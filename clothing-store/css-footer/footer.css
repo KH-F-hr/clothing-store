@@ -19,7 +19,7 @@ body {
 .instagram-banner {
     max-width: 1280px;
     height: 150px;
-    margin: 0 auto 55px auto; 
+    margin: 25px auto 55px auto;
     background-color: #f9d4d5; 
     background-image: url('fe922f35f0315b8d32e7fd348d6120fadf2e1e24.png');
     background-size: cover;
