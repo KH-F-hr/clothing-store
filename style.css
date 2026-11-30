@@ -1,0 +1,158 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+body{
+    font-family:"vazirmatn";
+    background-color: #ffffff;
+    color: #333333;
+}
+.site-header{
+    width:100%;
+    background-color: #FCF3F4;
+    }
+    .header-container{
+        max-width: 1440px;
+        height: 96px;
+        margin: 0 auto;
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        padding:0 24px;
+    }
+    .header-right{
+        width: 570px;
+        height: 96px;
+        display: flex;
+        align-items: center;
+        gap: 20px;
+    }
+    .menu-toggle{
+        background: none;
+        border: none;
+        cursor: pointer;
+        padding: 4px;
+        display: flex;
+        align-items: center;
+        color: #60474d;
+        transition: color 0.2s ease;
+    }
+    .menu-toggle:hover{
+        color: #F9d4d5;
+    }
+    .main-nav{
+        display: flex;
+    }
+    .nav-list{
+        display: flex;
+        list-style: none;
+        gap: 24px;
+    }
+    .nav-link{
+        text-decoration: none;
+        color: #60474d;
+        font-size: 15px;
+        font-weight: 500;
+        white-space: nowrap;
+        transition: color 0.2s ease;
+    }
+    .nav-link:hover,.nav-link.active{
+        color:#60474d;
+        font-weight: 600;
+    }
+    .header-center{
+        width: 140px;
+        height: 96px;
+        display:flex;
+        align-items: center;
+        justify-content: center;
+    }
+    .logo-link{
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        max-width: 100%;
+        max-height: 100%;
+    }
+    .site-logo{
+        max-width: 140px;
+        max-height: 80px;
+        object-fit: contain;
+    }
+    .header-left{
+        width:570px;
+        height: 96px;
+        display: flex;
+        align-items: center;
+        justify-content:flex-end;
+        gap: 16px;
+    }
+    .search-box {
+    display: flex;
+    align-items: center;
+    background-color: #F9d4d5;
+    border: 1px solid rgba(220, 180, 185, 0.4);
+    border-radius: 20px;
+    padding: 4px 12px;
+    width: 240px;
+    transition: all 0.2s ease;
+}
+.search-input::placeholder {
+    color: #855461 ;
+    opacity: 0.75;
+}
+
+.search-box:focus-within {
+    background-color: #ffffff;
+    border-color: #d18d96;
+    box-shadow: 0 0 0 2px rgba(209, 141, 150, 0.15);
+}
+
+.search-input {
+    border: none;
+    outline: none;
+    background: transparent;
+    width: 100%;
+    font-size: 13px;
+  font-family: 'Vazirmatn', sans-serif; /* اطمینان از اعمال روی اینپوت */
+    color: #333333;
+}
+
+.search-btn {
+    background: none;
+    border: none;
+    cursor: pointer;
+    padding: 0;
+    display: flex;
+    align-items: center;
+    color: #888888;
+}
+
+.search-btn:hover {
+    color: #333333;
+}
+
+.icon-btn {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: #4A4A4A;
+    text-decoration: none;
+    padding: 6px;
+    border-radius: 50%;
+    transition: all 0.2s ease;
+}
+
+.icon-btn:hover {
+    color: #000000;
+    background-color: rgba(255, 255, 255, 0.5);
+}
+
+.ui-icon {
+    width: 22px;
+    height: 22px;
+    stroke-width: 1.8;
+}
+        
+    
