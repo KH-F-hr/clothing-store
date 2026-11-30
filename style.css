@@ -1,158 +1,132 @@
-*{
-    margin: 0;
-    padding: 0;
-    box-sizing: border-box;
-}
-body{
-    font-family:"vazirmatn";
-    background-color: #ffffff;
-    color: #333333;
-}
-.site-header{
-    width:100%;
-    background-color: #FCF3F4;
-    }
-    .header-container{
-        max-width: 1440px;
-        height: 96px;
-        margin: 0 auto;
-        display: flex;
-        align-items: center;
-        justify-content: space-between;
-        padding:0 24px;
-    }
-    .header-right{
-        width: 570px;
-        height: 96px;
-        display: flex;
-        align-items: center;
-        gap: 20px;
-    }
-    .menu-toggle{
-        background: none;
-        border: none;
-        cursor: pointer;
-        padding: 4px;
-        display: flex;
-        align-items: center;
-        color: #60474d;
-        transition: color 0.2s ease;
-    }
-    .menu-toggle:hover{
-        color: #F9d4d5;
-    }
-    .main-nav{
-        display: flex;
-    }
-    .nav-list{
-        display: flex;
-        list-style: none;
-        gap: 24px;
-    }
-    .nav-link{
-        text-decoration: none;
-        color: #60474d;
-        font-size: 15px;
-        font-weight: 500;
-        white-space: nowrap;
-        transition: color 0.2s ease;
-    }
-    .nav-link:hover,.nav-link.active{
-        color:#60474d;
-        font-weight: 600;
-    }
-    .header-center{
-        width: 140px;
-        height: 96px;
-        display:flex;
-        align-items: center;
-        justify-content: center;
-    }
-    .logo-link{
-        display: flex;
-        align-items: center;
-        justify-content: center;
-        max-width: 100%;
-        max-height: 100%;
-    }
-    .site-logo{
-        max-width: 140px;
-        max-height: 80px;
-        object-fit: contain;
-    }
-    .header-left{
-        width:570px;
-        height: 96px;
-        display: flex;
-        align-items: center;
-        justify-content:flex-end;
-        gap: 16px;
-    }
-    .search-box {
-    display: flex;
-    align-items: center;
-    background-color: #F9d4d5;
-    border: 1px solid rgba(220, 180, 185, 0.4);
-    border-radius: 20px;
-    padding: 4px 12px;
-    width: 240px;
-    transition: all 0.2s ease;
-}
-.search-input::placeholder {
-    color: #855461 ;
-    opacity: 0.75;
-}
 
-.search-box:focus-within {
-    background-color: #ffffff;
-    border-color: #d18d96;
-    box-shadow: 0 0 0 2px rgba(209, 141, 150, 0.15);
-}
+        :root {
+            --bg-color: #fcf3f4;
+            --search-bg: #f9d4d5;
+            --text-color: #60474d;
+        }
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
+        body {
+            font-family: 'Vazirmatn', sans-serif;
+            color: var(--text-color);
+        }
+        .header {
+            background-color: var(--bg-color);
+            height: 96px;
+            width: 100%;
+            display: flex;
+            align-items: center;
+        }
+        .header-container {
+            max-width: 1440px;
+            width: 100%;
+            height: 100%;
+            margin: 0 auto;
+            padding: 0 40px; 
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+        }
+        .right-nav {
+            display: flex;
+            align-items: center;
+            gap: 24px;
+        }
+        .nav-links {
+            display: flex;
+            gap: 32px;
+            list-style: none;
+        }
+        .nav-links a {
+            text-decoration: none;
+            color: var(--text-color);
+            font-size: 20px;
+            font-weight: 400;
+            transition: opacity 0.3s ease;
+        }
+        .nav-links a:hover {
+            opacity: 0.7;
+            font-weight: 700;
+        }
+        .logo {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        }
+        .logo img {
+            width: 140px;
+            height: 96px;
+            object-fit: cover;
+            transform: scale(1);
 
-.search-input {
-    border: none;
-    outline: none;
-    background: transparent;
-    width: 100%;
-    font-size: 13px;
-  font-family: 'Vazirmatn', sans-serif; /* اطمینان از اعمال روی اینپوت */
-    color: #333333;
-}
-
-.search-btn {
-    background: none;
-    border: none;
-    cursor: pointer;
-    padding: 0;
-    display: flex;
-    align-items: center;
-    color: #888888;
-}
-
-.search-btn:hover {
-    color: #333333;
-}
-
-.icon-btn {
-    display: flex;
-    align-items: center;
-    justify-content: center;
-    color: #4A4A4A;
-    text-decoration: none;
-    padding: 6px;
-    border-radius: 50%;
-    transition: all 0.2s ease;
-}
-
-.icon-btn:hover {
-    color: #000000;
-    background-color: rgba(255, 255, 255, 0.5);
-}
-
-.ui-icon {
-    width: 22px;
-    height: 22px;
-    stroke-width: 1.8;
-}
-        
-    
+        }
+        .left-actions {
+            display: flex;
+            align-items: center;
+            gap: 24px;
+        }
+        .search-box {
+            display: flex;
+            align-items: center;
+            background-color: var(--search-bg);
+            width: 408px;
+            height: 42px;
+            border-radius: 21px; 
+            padding: 0 16px;
+        }
+        .search-box input {
+            flex-grow: 1;
+            background: transparent;
+            border: none;
+            outline: none;
+            font-family: inherit;
+            font-size: 20px;
+            color: var(--text-color);
+            padding-right: 8px;
+        }
+        .search-box input::placeholder {
+            color: var(--text-color);
+            opacity: 0.7;
+            font-size: 18px; 
+        }
+        .action-icons {
+            display: flex;
+            align-items: center;
+            gap: 16px;
+        }
+        .icon-btn {
+            background: transparent;
+            border: none;
+            color: var(--text-color);
+            cursor: pointer;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            transition: transform 0.2s ease;
+        }
+        .icon-btn:hover {
+            transform: scale(1.1); 
+        }
+        @media (max-width: 1024px) {
+            .nav-links {
+                display: none;
+            }
+            .search-box {
+                width: 250px; 
+            }
+            .header-container {
+                padding: 0 20px;
+            }
+        }
+        @media (max-width: 768px) {
+            .search-box {
+                display: none;
+            }
+            .logo img {
+                width: 100px;
+                height: 70px;
+            }
+        }
