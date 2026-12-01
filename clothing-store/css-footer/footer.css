@@ -13,8 +13,7 @@
 body {
     font-family: 'Vazirmatn', sans-serif;
     background-color: #fcf3f4;
-    direction: rtl;
-    padding-top: 40px; 
+    direction: rtl; 
   }
 .instagram-banner {
     max-width: 1280px;
