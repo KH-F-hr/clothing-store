@@ -63,6 +63,56 @@ body {
     object-fit: cover;
 }
 
+.main-content {
+    flex: 1; 
+    display: flex;
+    justify-content: center; 
+    padding-top: 89px; 
+    padding-bottom: 40px; 
+    padding-left: 16px;
+    padding-right: 16px;
+}
+
+.register-box {
+    width: 100%;
+    max-width: 700px;
+    height: 590px;
+    background-color: #f9d4d5;
+    border-radius: 24px; 
+    display: flex;
+    flex-direction: column;
+    align-items: center; 
+    padding-top: 50px; 
+}
+
+.user-icon {
+    color: #60474d;
+    margin-bottom: -3px; 
+}
+
+.register-title {
+    font-size: 28px;
+    font-weight: 700;
+    margin-bottom: 26px;
+}
+
+.register-subtitle {
+    font-size: 16px;
+    font-weight: 400;
+    margin-bottom: 32px;
+}
+
+@media (max-width: 768px) {
+    .register-box {
+        height: auto; 
+        min-height: 590px;
+        padding-top: 40px;
+    }
+    .main-content {
+        padding-top: 40px; 
+    }
+}
+
 @media (max-width: 768px) {
     .back-text {
         display: none;
