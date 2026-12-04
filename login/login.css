@@ -7,11 +7,64 @@
 body {
     font-family: 'Vazirmatn', sans-serif;
     color: #60474d;
-    background-image: url('bg-placeholder.jpg'); 
+    background-image: url(fdb5847748e36837db76596ce02e44a1ff3916b0.png); 
     background-size: cover;
     background-position: center;
     background-repeat: no-repeat;
     min-height: 100vh;
     display: flex;
     flex-direction: column;
+}
+
+.site-header {
+    background-color: #fcf3f4;
+    height: 96px;
+    width: 100%;
+}
+
+.header-container {
+    max-width: 1280px;
+    height: 100%;
+    margin: 0 auto; 
+    padding: 0 24px;
+    display: flex;
+    justify-content: space-between; 
+    align-items: center; 
+}
+
+.menu-btn {
+    background: none;
+    border: none;
+    cursor: pointer;
+    color: #60474d; 
+    display: flex;
+}
+
+.back-link {
+    display: flex;
+    align-items: center;
+    gap: 8px; 
+    text-decoration: none; 
+    color: #60474d;
+    font-weight: 700; 
+}
+.back-link svg {
+    transform: translateY(3px);
+}
+
+.logo {
+    position: absolute;
+    left: 50%;
+    transform: translateX(-50%);
+}
+.logo img{
+    width: 140px;
+    height: 96px;
+    object-fit: cover;
+}
+
+@media (max-width: 768px) {
+    .back-text {
+        display: none;
+    }
 }
