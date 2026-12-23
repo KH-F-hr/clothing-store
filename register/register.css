@@ -76,8 +76,8 @@ body {
 
 .verification-box {
     width: 100%;
-    max-width: 750px;
-    min-height: 540px;
+    max-width: 700px;
+    min-height: 590px;
     background-color: #f9d4d5;
     border-radius: 24px;
     display: flex;
@@ -85,4 +85,74 @@ body {
     align-items: center;
     text-align: center;
     padding: 36px 40px;
+}
+
+
+.message-icon {
+    width: 120px;
+    height: 120px;
+    color: #60474d;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-bottom: 0px;
+}
+
+.message-icon svg {
+    width: 120px;
+    height: 120px;
+}
+
+
+.verification-title {
+    font-size: 32px;
+    font-weight: 700;
+    color: #60474d;
+    line-height: 1.5;
+    margin-bottom: 20px;
+}
+
+.verification-subtitle {
+    font-size: 20px;
+    font-weight: 400;
+    color: #60474d;
+    line-height: 1.8;
+    margin-bottom: 20px;
+}
+
+.phone-label {
+    font-family: Arial, sans-serif;
+    font-size: 16px;
+    color: #60474d;
+    direction: ltr;
+    margin-bottom: 20px;
+}
+
+.verification-form {
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.otp-container {
+    display: flex;
+    justify-content: center;
+    direction: ltr;
+    gap: 20px;
+    width: 100%;
+    margin-bottom: 20px;
+}
+
+.otp-input {
+    width: 52px;
+    height: 60px;
+    border: 1px solid #c99fa2;
+    border-radius: 9px;
+    background-color: #fcf3f4;
+    outline: none;
+    text-align: center;
+    font-family: 'Vazirmatn', sans-serif;
+    font-size: 22px;
+    color: #60474d;
 }
