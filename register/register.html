@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Noora Wear</title>
+    <link rel="stylesheet" href="login.css">
+</head>
+<body>
+    <header class="site-header">
+        <div class="header-container">
+            <a href="index.html" class="back-link">
+                <svg width="24" height="24" viewBox="0 0 24 24"
+                    fill="none" stroke="currentColor"
+                    stroke-width="1.8" stroke-linecap="round"
+                    stroke-linejoin="round">
+                    <path d="M19 12H5"></path>
+                    <path d="M12 19L5 12L12 5"></path>
+                </svg>
+                <span class="back-text">بازگشت به فروشگاه</span>
+            </a>
+            <a href="index.html" class="logo">
+                <img src="/img/e378188863f8d0a07639efbdd55c94977d4d9170.jpg"
+                    alt="Noora Wear">
+            </a>
+            <button class="menu-btn" type="button"
+                aria-label="باز کردن منو">
+                <svg width="28" height="28" viewBox="0 0 24 24"
+                    fill="none" stroke="currentColor"
+                    stroke-width="1.8" stroke-linecap="round">
+                    <path d="M3 6H21"></path>
+                    <path d="M3 12H21"></path>
+                    <path d="M3 18H21"></path>
+                </svg>
+            </button>
+        </div>
+    </header>
+    <main class="main-content">
+        <section class="verification-box">
+            <div class="message-icon">
+                <svg width="64" height="64" viewBox="0 0 24 24"
+                    fill="none" stroke="currentColor"
+                    stroke-width="1.8" stroke-linecap="round"
+                    stroke-linejoin="round">
+                    <path d="M21 11.5a8.4 8.4 0 0 1-.9 3.8
+                    8.5 8.5 0 0 1-7.6 4.7
+                    8.4 8.4 0 0 1-3.8-.9L3 21l1.9-5.7
+                    a8.4 8.4 0 0 1-.9-3.8
+                    8.5 8.5 0 0 1 4.7-7.6
+                    8.4 8.4 0 0 1 3.8-.9h.5
+                    a8.5 8.5 0 0 1 8 8v.5z"></path>
+                    <path d="M8 10H16"></path>
+                    <path d="M8 14H13"></path>
+                </svg>
+            </div>
+            <h1 class="verification-title">
+                تأیید شماره موبایل
+            </h1>
+            <p class="verification-subtitle">
+                کد تأیید ارسال شده به شماره موبایل زیر را وارد کنید.
+            </p>
+            <span class="phone-label">
+                phone number
+            </span>
+            <form class="verification-form">
+                <div class="otp-container">
+                    <input type="text" inputmode="numeric"
+                        maxlength="1" class="otp-input"
+                        aria-label="رقم اول کد تأیید">
+                    <input type="text" inputmode="numeric"
+                        maxlength="1" class="otp-input"
+                        aria-label="رقم دوم کد تأیید">
+                    <input type="text" inputmode="numeric"
+                        maxlength="1" class="otp-input"
+                        aria-label="رقم سوم کد تأیید">
+                    <input type="text" inputmode="numeric"
+                        maxlength="1" class="otp-input"
+                        aria-label="رقم چهارم کد تأیید">
+                </div>
+                <p class="resend-code">
+                    ارسال مجدد کد تا
+                    <span class="resend-timer"></span>
+                </p>
+                <button type="button" class="submit-btn">
+                    تأیید و ادامه
+                </button>
+            </form>
+            <div class="divider"></div>
+            <a href="register.html" class="change-phone">
+                تغییر شماره موبایل
+            </a>
+        </section>
+    </main>
+</body>
+</html>
