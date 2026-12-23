@@ -7,15 +7,18 @@
 body {
     font-family: 'Vazirmatn', sans-serif;
     color: #60474d;
-    background-image: url(fdb5847748e36837db76596ce02e44a1ff3916b0.png); 
-    background-size: cover;
-    background-position: center;
-    background-repeat: no-repeat;
     min-height: 100vh;
     display: flex;
     flex-direction: column;
 }
-
+.main-content{
+    background-image: url(/img/fdb5847748e36837db76596ce02e44a1ff3916b0.png); 
+    background-repeat: no-repeat;
+    background-size: 100% 100%;
+    background-position: center center;
+    min-height: 100vh;
+    width: 100%;
+}
 .site-header {
     background-color: #fcf3f4;
     height: 96px;
