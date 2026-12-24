@@ -1,0 +1,30 @@
+# Python virtual environment
+.venv/
+
+# Python temporary files
+__pycache__/
+*.pyc
+
+# Local database
+db.sqlite3
+
+# Secret environment files
+.env
+.env.*
+!.env.example
+# Python
+__pycache__/
+*.py[cod]
+
+# Virtual environment
+.venv/
+venv/
+
+# Local database
+db.sqlite3*
+
+# Uploaded images
+media/
+
+# Test cache
+.pytest_cache/
