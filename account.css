@@ -1,0 +1,481 @@
+
+/* تنظیمات کلی صفحه */
+
+:root {
+    --bg-color: #fcf3f4;
+    --card-color: #f9d4d5;
+    --text-color: #60474d;
+    --white-color: #fff8f8;
+    --border-color: #c9aeb1;
+    --search-bg: #f9d4d5;
+}
+
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: 'Vazirmatn', sans-serif;
+    background-color: var(--bg-color);
+    color: var(--text-color);
+}
+
+
+/* عنوان صفحه */
+/* هدر: 1440×96 */
+.header {
+            background-color: var(--bg-color);
+            height: 96px;
+            width: 100%;
+            display: flex;
+            align-items: center;
+            border-bottom: 1px solid #60474D;
+        }
+        .header .logo img {
+            height: 88px !important;
+        }
+        .header-container {
+            width: min(1280px, calc(100% - 48px));
+            height: 100%;
+            margin: 0 auto;
+            padding: 0;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+        }
+        .right-nav {
+            display: flex;
+            align-items: center;
+            gap: 24px;
+        }
+        .nav-links {
+            display: flex;
+            gap: 32px;
+            list-style: none;
+        }
+        .nav-links a {
+            text-decoration: none;
+            color: var(--text-color);
+            font-size: 20px;
+            font-weight: 400;
+            transition: opacity 0.3s ease;
+        }
+        .nav-links a:hover {
+            opacity: 0.7;
+        }
+        .logo {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        }
+        .logo img {
+            width: 140px;
+            height: 96px;
+            object-fit: cover;
+        }
+        .left-actions {
+            display: flex;
+            align-items: center;
+            gap: 24px;
+        }
+        .search-box {
+            display: flex;
+            align-items: center;
+            background-color: var(--search-bg);
+            width: 408px;
+            height: 42px;
+            border-radius: 21px; 
+            padding: 0 16px;
+        }
+        .search-box input {
+            flex-grow: 1;
+            background: transparent;
+            border: none;
+            outline: none;
+            font-family: inherit;
+            font-size: 20px;
+            color: var(--text-color);
+            padding-right: 8px;
+        }
+        .search-box input::placeholder {
+            color: var(--text-color);
+            opacity: 0.7;
+            font-size: 18px; 
+        }
+        .action-icons {
+            display: flex;
+            align-items: center;
+            gap: 16px;
+        }
+        .icon-btn {
+            background: transparent;
+            border: none;
+            color: var(--text-color);
+            cursor: pointer;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            transition: transform 0.2s ease;
+        }
+        .icon-btn:hover {
+            transform: scale(1.1); 
+        }
+
+/* محدوده اصلی صفحه */
+.account-container {
+    width: min(1287px, calc(100% - 48px));
+    margin: 0 auto 40px;
+    padding-top: 14px;
+}
+
+/* عنوان حساب کاربری */
+.account-heading { margin-bottom: 23px; }
+.account-heading h1 { font-size: 28px; font-weight: 700; line-height: 46px; }
+.account-heading p { font-size: 15px; line-height: 26px; margin-top: 6px; }
+
+/* چیدمان */
+.account-layout {
+    display: grid;
+    grid-template-columns: 345fr 902fr;
+    grid-template-areas: "sidebar content";
+    column-gap: 33px;
+    row-gap: 14px;
+}
+
+.account-sidebar { grid-area: sidebar; }
+
+.account-content {
+    grid-area: content;
+    display: flex;
+    flex-direction: column;
+    min-width: 0;
+}
+
+/* کارت‌ها */
+.welcome-card,
+.info-card,
+.orders-section {
+    background-color: var(--card-color);
+    border-radius: 16px;
+}
+
+.welcome-card {
+    min-height: 100px;
+    padding: 12px 24px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+}
+
+.welcome-card h2 { font-size: 20px; }  /* تخمینی */
+.welcome-card p { font-size: 14px; }   /* تخمینی */
+
+.account-cards {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 22px;
+    margin-top: 13px;
+}
+
+.info-card {
+    min-height: 156px;
+    padding: 17px 18px;
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+}
+
+.info-card h3 {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    height: 24px;
+    font-size: 20px;
+    font-weight: 600;
+    line-height: 24px;
+}
+
+.info-card p {
+    margin-top: 14px;
+    font-size: 16px;
+    font-weight: 400;
+    line-height: 35px;
+}
+
+.info-card a {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    margin-top: 13px;
+    color: var(--text-color);
+    text-decoration: none;
+    font-size: 14px;   /* تخمینی */
+    font-weight: 600;
+    line-height: 29px;
+}
+
+/* سفارش‌ها */
+/* سفارش‌ها */
+.orders-section {
+    min-height: 405px;
+    margin-top: 15px;
+    padding: 0 19px 19px;
+}
+
+.orders-header {
+    height: 74px;
+    margin: 0 -5px;
+    padding: 0 5px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    border-bottom: 1px solid var(--text-color);
+}
+
+.orders-header h2 { font-size: 20px; font-weight: 600; } /* تخمینی */
+
+.orders-header a {
+    color: var(--text-color);
+    text-decoration: none;
+    font-size: 16px; /* تخمینی */
+}
+
+/* کادر جدول: 864×287 */
+.orders-content {
+    height: 287px;
+    margin-top: 25px;
+    padding: 0 17px 0 20px;
+    background-color: var(--bg-color);
+    border-radius: 16px;
+    overflow-x: auto;
+}
+
+.orders-table,
+.orders-table thead,
+.orders-table tbody { display: block; }
+
+.orders-table { min-width: 600px; }
+
+.orders-table tr {
+    display: grid;
+    grid-template-columns: repeat(4, 133px);
+    justify-content: space-between;
+    align-items: center;
+    text-align: center;
+    border-bottom: 1px solid var(--text-color);
+}
+
+.orders-table thead tr { height: 53px; margin-top: 13px; }
+.orders-table tbody tr { height: 73px; }
+.orders-table tbody tr:first-child { height: 78px; }
+.orders-table tbody tr:last-child { height: 70px; border-bottom: 0; }
+
+.orders-table th {
+    font-size: 20px;
+    font-weight: 600;
+    line-height: 35px;
+}
+
+/* وضعیت سفارش: 133×40 */
+.order-status {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 133px;
+    height: 40px;
+    border-radius: 16px;
+    background-color: var(--card-color);
+    font-size: 16px;
+    line-height: 35px;
+    transform: translateX(2px);
+}
+
+.cancelled { color: #DB3848; } /* تخمینی */
+
+/* حالت بدون سفارش */
+.orders-empty {
+    height: auto;
+    min-height: 287px;
+    padding: 18px 20px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+}
+
+.orders-content[hidden] { display: none; }
+
+.empty-icon { width: 64px; height: 64px; }
+.orders-empty h3 { margin-top: 12px; font-size: 22px; font-weight: 600; line-height: 36px; }
+.orders-empty p { margin-top: 8px; font-size: 15px; line-height: 28px; }
+
+.shop-btn {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    min-width: 189px;
+    height: 58px;
+    margin-top: 16px;
+    padding: 0 16px;
+    background-color: var(--text-color);
+    color: var(--white-color);
+    border-radius: 8px;
+    text-decoration: none;
+    font-size: 20px;
+    font-weight: 600;
+}
+
+.shop-btn:hover { opacity: 0.85; }
+
+/* سایدبار */
+
+/* سایدبار: 345×689 */
+.account-sidebar {
+    background-color: var(--card-color);
+    border-radius: 16px;
+    padding: 13px 16px;
+}
+
+.account-sidebar svg {
+    flex-shrink: 0;
+    fill: none;
+    stroke: currentColor;
+    stroke-width: 1.5;
+    stroke-linecap: round;
+    stroke-linejoin: round;
+}
+
+.sidebar-user {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    height: 51px;
+    border-bottom: 0.5px solid var(--text-color);
+}
+
+.sidebar-user h3 {
+    font-size: 16px;   /* تخمینی */
+    font-weight: 600;
+}
+
+.sidebar-menu {
+    display: flex;
+    flex-direction: column;
+    gap: 30px;
+    margin-top: 29px;
+}
+
+.sidebar-menu a {
+    display: flex;
+    align-items: center;
+    gap: 11px;
+    height: 30px;
+    color: var(--text-color);
+    text-decoration: none;
+    font-size: 16px;
+    font-weight: 400;
+    line-height: 40px;
+}
+
+.sidebar-menu a.profile-link { gap: 8px; }
+.sidebar-menu a.logout-link { font-size: 14px; }
+.sidebar-menu a:hover { opacity: 0.7; }
+
+/* واکنش گرایی تبلت */
+
+@media (max-width: 900px) {
+    .account-layout {
+        grid-template-columns: 1fr;
+        grid-template-areas:
+            "sidebar"
+            "content";
+    }
+
+    .account-sidebar {
+        min-height: auto;
+    }
+
+    .sidebar-menu {
+        flex-direction: row;
+        flex-wrap: wrap;
+    }
+
+}
+
+
+/* واکنش گرایی موبایل */
+
+@media (max-width: 600px) {
+
+    .account-container {
+        width: calc(100% - 24px);
+        margin-top: 20px;
+    }
+
+    .account-heading h1 {
+        font-size: 21px;
+    }
+
+    .account-heading p {
+        font-size: 12px;
+    }
+
+    .account-cards {
+        grid-template-columns: 1fr;
+    }
+
+    .welcome-card {
+        padding: 16px;
+    }
+
+    .info-card {
+        min-height: 105px;
+    }
+
+    .orders-section {
+        padding: 14px;
+    }
+
+    .orders-header h2 {
+        font-size: 15px;
+    }
+
+    .orders-header a {
+        font-size: 12px;
+    }
+
+    .account-sidebar {
+        padding: 14px;
+    }
+
+    .sidebar-menu a {
+        font-size: 12px;
+        padding: 9px;
+    }
+
+}
+
+/* هدر در صفحه‌های کوچک‌تر */
+@media (max-width: 1200px) {
+    .nav-links { display: none; }
+    .search-box { width: 320px; }
+}
+
+@media (max-width: 700px) {
+    .header { height: auto; padding: 8px 0 12px; }
+    .header-container {
+        width: calc(100% - 24px);
+        display: grid;
+        grid-template-columns: 1fr auto 1fr;
+        row-gap: 8px;
+    }
+    .right-nav { justify-self: start; }
+    .logo img { width: 100px; height: 68px; }
+    .left-actions { display: contents; }
+    .action-icons { grid-row: 1; grid-column: 3; justify-self: end; gap: 16px; }
+    .search-box { grid-row: 2; grid-column: 1 / -1; width: 100%; }
+    .search-box input { min-width: 0; font-size: 16px; }
+}
