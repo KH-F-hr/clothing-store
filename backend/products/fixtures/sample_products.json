@@ -1,0 +1,70 @@
+[
+{
+  "model": "products.category",
+  "pk": 1,
+  "fields": {
+    "name": "شومیز"
+  }
+},
+{
+  "model": "products.category",
+  "pk": 2,
+  "fields": {
+    "name": "تیشرت"
+  }
+},
+{
+  "model": "products.product",
+  "pk": 1,
+  "fields": {
+    "category": 1,
+    "name": "شومیز سفید زنانه",
+    "description": "شومیز زنانه مناسب استفاده روزمره",
+    "price": 850000,
+    "is_active": true,
+    "created_at": "2026-12-24T19:26:08.580Z"
+  }
+},
+{
+  "model": "products.product",
+  "pk": 2,
+  "fields": {
+    "category": 2,
+    "name": "تیشرت صورتی زنانه",
+    "description": "تیشرت نخی زنانه مناسب استفاده روزمره",
+    "price": 1450000,
+    "is_active": true,
+    "created_at": "2026-12-24T19:51:13.324Z"
+  }
+},
+{
+  "model": "products.productvariant",
+  "pk": 1,
+  "fields": {
+    "product": 1,
+    "color": "سفید",
+    "size": "M",
+    "stock": 5
+  }
+},
+{
+  "model": "products.productvariant",
+  "pk": 2,
+  "fields": {
+    "product": 1,
+    "color": "سفید",
+    "size": "L",
+    "stock": 3
+  }
+},
+{
+  "model": "products.productvariant",
+  "pk": 3,
+  "fields": {
+    "product": 2,
+    "color": "صورتی",
+    "size": "M",
+    "stock": 10
+  }
+}
+]
